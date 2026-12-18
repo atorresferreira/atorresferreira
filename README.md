@@ -11,7 +11,6 @@ I build web tools (and android apps) that solve problems.
 | [Eco](https://antoniotorres.eu/eco/) | a platform that monitors the occupancy of cultural and business events in real time and warns before they get too full. | [eco](https://github.com/antoniotorres-clients/eco) |
 | [Field](https://antoniotorres.eu/field/) | automatic analysis of KoboToolbox surveys for field teams, with AI only on request. It includes an Android app I built for the counts. | [field](https://github.com/antoniotorres-clients/field) |
 | [Bici](https://antoniotorres.eu/bici/) | a school mobility tool for following bike buses on the way to school: stops, safety and impact. | [bici](https://github.com/antoniotorres-clients/bici) |
-
 | Field Counter | Android app for volunteer pedestrian counts. Sends each session to KoboToolbox, where Field reads it. | private |
 
 ### How they are built
