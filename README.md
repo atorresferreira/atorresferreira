@@ -1,17 +1,17 @@
 # António Torres
 
-I build small web tools that run in the browser: a map of every route from fitness exports, viewers for field survey
-data, and counters for events and pedestrians.
+I build web tools (and android apps) that solve problems.
 
 ### Projects
 
 | Project | What it does | Code |
 |---|---|---|
-| [allroutes.app](https://allroutes.app) | Puts every activity from a Strava, Garmin Connect, Komoot or RWGPS export on one map, with a heatmap. Runs in the browser. | private · [test reports](https://github.com/atorresferreira/allroutes-reports) |
-| [Field](https://antoniotorres.eu/field/) | Keeps a local copy of KoboToolbox survey data, checks its quality and analyses it. | [field](https://github.com/antoniotorres-clients/field) |
-| [Bici](https://antoniotorres.eu/bici/) | Analyses school bike bus surveys, with the KoboToolbox forms that collect them. | [bici](https://github.com/antoniotorres-clients/bici) |
-| [Eco](https://antoniotorres.eu/eco/) | Counts events and occupancy in near real time. Demo with invented data. | [eco](https://github.com/antoniotorres-clients/eco) |
-| [Folio](https://antoniotorres.eu/folio/) | Reads Trade Republic exports and shows the portfolio. Demo with an invented portfolio. | [folio](https://github.com/antoniotorres-clients/folio) |
+| [allroutes.app](https://allroutes.app) | a web tool for cyclists, runners and hikers to see and share all their adventures on a single map. | private · [test reports](https://github.com/atorresferreira/allroutes-reports) |
+| [Folio](https://antoniotorres.eu/folio/) | helps ETF investors see what their portfolio is worth, how much risk it carries and how much tax they will owe in Portugal. The data stays in the browser: 100% private. | [folio](https://github.com/antoniotorres-clients/folio) |
+| [Eco](https://antoniotorres.eu/eco/) | a platform that monitors the occupancy of cultural and business events in real time and warns before they get too full. | [eco](https://github.com/antoniotorres-clients/eco) |
+| [Field](https://antoniotorres.eu/field/) | automatic analysis of KoboToolbox surveys for field teams, with AI only on request. It includes an Android app I built for the counts. | [field](https://github.com/antoniotorres-clients/field) |
+| [Bici](https://antoniotorres.eu/bici/) | a school mobility tool for following bike buses on the way to school: stops, safety and impact. | [bici](https://github.com/antoniotorres-clients/bici) |
+
 | Field Counter | Android app for volunteer pedestrian counts. Sends each session to KoboToolbox, where Field reads it. | private |
 
 ### How they are built
@@ -23,4 +23,4 @@ data, and counters for events and pedestrians.
 
 ### Elsewhere
 
-[antoniotorres.eu](https://antoniotorres.eu) · [antoniotorres-clients](https://github.com/antoniotorres-clients)
+[antoniotorres.eu](https://antoniotorres.eu)
